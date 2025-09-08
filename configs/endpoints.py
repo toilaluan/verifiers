@@ -89,4 +89,9 @@ ENDPOINTS = {
         "url": "http://0.0.0.0:8002/v1",
         "key": "EMPTY",
     },
+    "openrouter-gpt-4o-mini": {
+        "model": "openai/gpt-4o-mini",
+        "url": "https://openrouter.ai/api/v1",
+        "key": "OPENROUTER_API_KEY",
+    },
 }
